@@ -1,2 +1,6 @@
 streamlit
 feedparser
+matplotlib
+pandas
+konlpy
+wordcloud
