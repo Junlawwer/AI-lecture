@@ -4,3 +4,5 @@ matplotlib
 pandas
 konlpy
 wordcloud
+default-jdk
+fonts-nanum
